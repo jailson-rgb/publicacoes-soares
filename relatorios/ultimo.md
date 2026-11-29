@@ -1,12 +1,14 @@
-# Resultados – Advocacia Soares – semana até 22/11/2026
+# Resultados – Advocacia Soares – semana até 29/11/2026
 
-**Instagram @soaresadvc:** 233 seguidores (+25 na semana) · 8 publicações
+**Instagram @soaresadvc:** 248 seguidores (+15 na semana) · 10 publicações
 **Facebook:** 2 seguidores da Página
 
 ## Posts do feed (últimos 30 dias)
 
 | Post | Data | Tipo | Tema | Alcance | Curtidas | Coment. | Salvos | Compart. |
 |---|---|---|---|---|---|---|---|---|
+| [P2026-027](https://www.instagram.com/reel/DgN7BkYPY3p/) | 26/11 | Reels | Você já pagou ao banco, ou a qualquer fornecedor, uma cobran | 0 | 29 | 9 | – | – |
+| [P2026-020](https://www.instagram.com/p/DgIPFZVjcaD/) | 24/11 | Image | A Justiça vai ter núcleos só para encontrar bens. | 0 | 1 | 0 | – | – |
 | [P2026-015](https://www.instagram.com/p/Df9dG4mF-Hh/) | 20/11 | Carousel_Album | Fim da escala 6x1: o que muda para a sua empresa? | 0 | 3 | 0 | – | – |
 | [P2026-007](https://www.instagram.com/p/Df7XG0iFTTE/) | 19/11 | Image | Na hora de cobrar na Justiça, o documento que a empresa tem  | 0 | 2 | 0 | – | – |
 | [P2026-012](https://www.instagram.com/reel/Df7GG5ADIq1/) | 19/11 | Reels | Novo CNPJ, mesmas dívidas. Em 40 segundos: o que o STJ diz q | 0 | 4 | 0 | – | – |
@@ -23,12 +25,12 @@ funciona com o público orgânico e tende a render melhor quando pago.
 
 ## Avisos da API (para o Claude resolver)
 - 17841432585469783/insights → (#10) Application does not have permission for this action
+- 17972630561965160/insights → (#10) Application does not have permission for this action
+- 17922341382458596/insights → (#10) Application does not have permission for this action
 - 18100349528443682/insights → (#10) Application does not have permission for this action
 - 18048109604810869/insights → (#10) Application does not have permission for this action
 - 18349706734280073/insights → (#10) Application does not have permission for this action
 - 18123032648325791/insights → (#10) Application does not have permission for this action
 - 18019520078966140/insights → (#10) Application does not have permission for this action
-- 18118539170584195/insights → (#10) Application does not have permission for this action
-- 18062548427803164/insights → (#10) Application does not have permission for this action
 
-<!-- seguidores_ig=233 -->
+<!-- seguidores_ig=248 -->
