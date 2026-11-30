@@ -1,0 +1,8 @@
+{"id":"P2026-042","tipo":"Carrossel","formato":"carrossel longo · pergunta+comparativo+checklist+passos+frase",
+ "laminas":[
+  {"layout":"pergunta","chamada":"Série · Quando o devedor não consegue pagar · 1/3","pergunta":"Seu devedor pediu recuperação extrajudicial. E agora?","resposta":"Entenda o instituto e o que muda para quem tem um crédito a receber."},
+  {"layout":"comparativo","titulo":"Recuperação judicial x extrajudicial","esquerda":"Judicial","itens_esquerda":["Plano negociado dentro do processo, com assembleia","Administrador judicial","Suspensão ampla das execuções"],"direita":"Extrajudicial","itens_direita":["Plano negociado antes e levado ao juiz para homologação","Alcança só as espécies de crédito escolhidas no plano","Suspensão restrita (art. 163, § 8º)"]},
+  {"layout":"checklist","titulo":"Quem pode pedir e o que fica de fora","itens":["Empresário ou sociedade empresária com mais de 2 anos de atividade regular (arts. 48 e 161)","Não pode quem tem recuperação judicial pendente ou obteve recuperação há menos de 2 anos","Ficam fora: tributos, alienação fiduciária e adiantamento de câmbio","Quórum: mais da metade dos créditos de cada espécie abrangida (art. 163)"]},
+  {"layout":"passos","titulo":"Se o seu crédito estiver no plano","passos":[{"titulo":"Confira a espécie","texto":"Veja se o seu crédito pertence a uma das espécies abrangidas."},{"titulo":"Acompanhe o edital","texto":"Credores têm 30 dias para impugnar (art. 164)."},{"titulo":"Está fora do plano?","texto":"Para o STJ, a execução segue normalmente (3ª Turma, 2026)."}]},
+  {"layout":"frase","frase":"Recuperação extrajudicial é acordo, não blindagem: só alcança quem está no plano.","assinatura":"Advocacia Soares","fundo":"escuro"}
+ ]}
