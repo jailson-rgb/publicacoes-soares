@@ -1,0 +1,6 @@
+{"id":"P2026-039","tipo":"Carrossel","formato":"carrossel curto · pergunta+marcatexto+jurisprudencia",
+ "laminas":[
+  {"layout":"pergunta","chamada":"Distrato de lote","pergunta":"O comprador desistiu do lote. A loteadora pode cobrar pelo uso de um terreno vazio?","resposta":"Para a 4ª Turma do STJ, pode. Entenda nas próximas lâminas."},
+  {"layout":"marcatexto","chamada":"O que diz a lei","cabecalho":"Lei 6.766/1979 · art. 32-A, I","antes":"Na rescisão por fato do comprador, podem ser descontados ","grifo":"os valores correspondentes à eventual fruição do imóvel, até o equivalente a 0,75% sobre o valor atualizado do contrato,","depois":" contados da transmissão da posse até a restituição do lote.","nota":"Incluído pela Lei do Distrato (Lei 13.786/2018)."},
+  {"layout":"jurisprudencia","tribunal":"STJ · 4ª TURMA","tese":"A taxa de fruição pode ser descontada mesmo em lote sem construção.","referencia":"AREsp 2.653.658-MS · Rel. Min. João Otávio de Noronha · 17/11/2026","pratica":"\"Eventual\" não exige prova de que o comprador explorou o lote: basta a fruição que a posse torna possível. Atenção: as Turmas do STJ divergem, e a 2ª Seção deve uniformizar o tema.","tamanho":58}
+ ]}
