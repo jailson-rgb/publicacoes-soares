@@ -14,7 +14,7 @@ Nova edição sai todo ano em junho: atualizar esta folha.
 - 40,9 milhões de casos novos em 2025 (maior volume da série) e 75,5 milhões de processos em tramitação no fim de 2025.
 - Taxa de congestionamento geral: 62,6% (era 63,4%); líquida: 56,6% (menor da série).
 - Tempo médio dos processos julgados/baixados: 2 anos e 4 meses; pendentes: 3 anos e 7 meses (Justiça Estadual: 3 anos e 8 meses).
-- Execução é a fase mais longa; congestionamento médio da execução: 68%.
+- Execução é a fase mais longa: congestionamento de 71% na execução x 59% no conhecimento; 4 anos e 11 meses até a 1ª sentença na execução x 1 ano e 3 meses no conhecimento (Projuris e Nexo, set-out/2026). ATENÇÃO: o "68%" que circulou é de outra base – não usar.
 - Execuções fiscais: congestionamento 72,4%; tempo médio dos baixados 8 anos e 2 meses.
 - Índice de conciliação geral: 11,2% (era 11%); na execução: 7,5% (era 6,7%).
 - Execução de títulos extrajudiciais não fiscais na Justiça Estadual: conciliação de 28% (um dos maiores percentuais).
