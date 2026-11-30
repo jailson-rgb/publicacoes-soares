@@ -281,5 +281,17 @@ As duas marcas usam os MESMOS desenhos (cada uma na sua identidade). Para os per
 - JÁ CRIADOS para a semana 07–11/12/2026 (aguardando aprovação; a rodada de domingo NÃO deve criar posts nestes
   espaços nem repetir os temas): qua 09/12 08:30 mini-artigo LinkedIn "print como prova" (P2026-040); qui 10/12 12:00
   carrossel "taxa de fruição" (P2026-039, ocupa a quinta de feed); sex 11/12 08:30 artigo LinkedIn "taxa de fruição" (P2026-041).
+- Também já criados para 07–11/12: ter 08/12 08:30 artigo LinkedIn e 12:00 carrossel da série (P2026-043 e P2026-042,
+  recuperação extrajudicial – ocupa a terça de feed).
 - Falta só o VÍDEO do Tema 1210, que depende da gravação do Jailson.
+
+## Série "Quando o devedor não consegue pagar" (Jailson, 30/11/2026) – 1 instituto por semana, na TERÇA
+- Cada semana: carrossel de feed na terça 12:00 (recuperação de ativos) + artigo no LinkedIn na terça 08:30 (substitui
+  o mini-artigo da semana). Foco no que muda para quem tem um crédito a receber; sem caso, sem promessa, sem método.
+- 1/3 Recuperação extrajudicial (Lei 11.101/2005, arts. 161 a 167): semana 07–11/12 – JÁ CRIADO (P2026-042/043).
+- 2/3 Superendividamento (CDC, arts. 54-A a 54-G e 104-A a 104-C, Lei 14.181/2021; mínimo existencial – decreto vigente;
+  só pessoa física de boa-fé; dívidas de consumo; o que o credor empresa precisa saber): semana 14–18/12.
+- 3/3 Insolvência civil (CPC/1973, arts. 748 a 786-A, mantidos pelo art. 1.052 do CPC/2015 até lei específica; pessoa
+  física e sociedade não empresária; concurso universal de credores; comparação com falência): semana 21–25/12.
+- Conferir cada artigo de lei no texto oficial (Planalto) antes de publicar.
 - Concluídos: Tema 929 (vídeo 26/11 e artigo 03/12), Tema 1210 (artigo 04/12), print como prova (post 04/12).
