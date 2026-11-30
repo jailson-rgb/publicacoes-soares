@@ -294,4 +294,7 @@ As duas marcas usam os MESMOS desenhos (cada uma na sua identidade). Para os per
 - 3/3 Insolvência civil (CPC/1973, arts. 748 a 786-A, mantidos pelo art. 1.052 do CPC/2015 até lei específica; pessoa
   física e sociedade não empresária; concurso universal de credores; comparação com falência): semana 21–25/12.
 - Conferir cada artigo de lei no texto oficial (Planalto) antes de publicar.
+- Fechamento: ter 29/12/2026 – post de ÁREA DE ATUAÇÃO "recuperação extrajudicial ao lado do CREDOR" (feed P2026-044,
+  story P2026-045, LinkedIn P2026-046) – JÁ CRIADO. Decisão do Jailson (30/11): divulgar a RE só do lado do credor
+  (não oferecer a RE à empresa devedora, para não confundir o público). Nunca chamar de "produto".
 - Concluídos: Tema 929 (vídeo 26/11 e artigo 03/12), Tema 1210 (artigo 04/12), print como prova (post 04/12).
