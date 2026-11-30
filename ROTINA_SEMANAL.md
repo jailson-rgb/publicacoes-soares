@@ -277,10 +277,9 @@ As duas marcas usam os MESMOS desenhos (cada uma na sua identidade). Para os per
   Justo Acordo) e stories com esses números em qualquer semana. Citar "CNJ, Justiça em Números 2026 (ano-base 2025)";
   conferir cada número no PDF oficial antes de usar.
 
-## Pauta pendente pedida pelo Jailson (25/11/2026) – encaixar nas próximas semanas, tirar daqui quando sair
-- Taxa de fruição (STJ, AREsp 2.653.658-MS, 4ª Turma, maioria, 17/11/2026 – CONFERIR relator e teor no Informativo 911;
-  anotação de 25/11: teto de 0,75% do valor atualizado do imóvel, conferir se mensal): carrossel com pergunta provocativa + artigo no LinkedIn.
-- Print de WhatsApp como prova (REsp 2.277.583-RS): post já em 04/12 (P2026-038); falta o artigo no LinkedIn.
-- Tema 1210 (desconsideração): artigo crítico em 04/12 (P2026-037); falta o VÍDEO, que depende da gravação do Jailson.
-- Tema 929: vídeo publicado em 26/11 (P2026-027) e artigo em 03/12 (P2026-036). Concluído.
-
+## Pauta pendente pedida pelo Jailson (25/11/2026) – situação em 30/11/2026
+- JÁ CRIADOS para a semana 07–11/12/2026 (aguardando aprovação; a rodada de domingo NÃO deve criar posts nestes
+  espaços nem repetir os temas): qua 09/12 08:30 mini-artigo LinkedIn "print como prova" (P2026-040); qui 10/12 12:00
+  carrossel "taxa de fruição" (P2026-039, ocupa a quinta de feed); sex 11/12 08:30 artigo LinkedIn "taxa de fruição" (P2026-041).
+- Falta só o VÍDEO do Tema 1210, que depende da gravação do Jailson.
+- Concluídos: Tema 929 (vídeo 26/11 e artigo 03/12), Tema 1210 (artigo 04/12), print como prova (post 04/12).
