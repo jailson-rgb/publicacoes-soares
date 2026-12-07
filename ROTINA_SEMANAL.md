@@ -219,6 +219,9 @@ As duas marcas usam os MESMOS desenhos (cada uma na sua identidade). Para os per
 - REGRA (Jailson, 15/11/2026): toda publicação do LinkedIn é feita NA PÁGINA "Advocacia Soares"
   (linkedin.com/company/advocacia-soares) e depois COMPARTILHADA no perfil pessoal do Jailson
   ("Compartilhar com ideias", com uma frase curta dele). Nunca publicar só no perfil pessoal.
+- FORMATO ARTIGO (Jailson, 07/12/2026): TODA publicação da Advocacia Soares no LinkedIn é feita EM FORMA DE ARTIGO
+  ("Escrever artigo" na página), nunca como post comum. Título = 1ª linha do texto aprovado; corpo = o restante, sem
+  alterar nada; sem imagem de capa. No status.csv: "LinkedIn página (artigo) + perfil".
 - Sempre com legenda (texto + hashtags); publicação sem texto quase não aparece no feed.
 - SÓ TEXTO (Jailson, 16/11/2026): no LinkedIn não há vídeo nem carrossel; só mini-artigos em texto e o artigo mensal.
 - Mini-artigo semanal: aprofunda o tema principal da semana (de preferência o da quinta), 1.300–2.500 caracteres,
